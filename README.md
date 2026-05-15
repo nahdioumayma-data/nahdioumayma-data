@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  🎓 <b>Ingénieur Agronome</b> spécialisée en productions animale, végétale et agriculture durable. <br>
   📊 <b>Data Analyst</b> passionnée par l'extraction de valeur à partir des données complexes. <br>
+  🎓 <b>Ingénieur Agronome</b> spécialisée en productions animale, végétale et agriculture durable. <br>
   ✍️ <b>Rédactrice Web SEO</b> pour un contenu numérique impactant et optimisé.
 </p>
 
