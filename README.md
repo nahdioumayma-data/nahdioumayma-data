@@ -6,7 +6,7 @@
 
 <!-- Intro -->
 <p style="margin: 15px;" align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?duration=2000&color=2eb82e&center=true&vCenter=true&lines=Data+Analyst;Ingénieur+Agronome;PhD+Student;Rédactrice+Web+SEO">
+    <img src="https://readme-typing-svg.herokuapp.com?duration=2000&color=2eb82e&center=true&vCenter=true&lines=Data+Analyst">
     <h3 align="center">"Il faut viser la lune car même en cas d'échec, on atterrit dans les étoiles." 🌙</h3>
     <h3 align="center">🚀 Si on veut, on peut ! </h3>
 </p>
